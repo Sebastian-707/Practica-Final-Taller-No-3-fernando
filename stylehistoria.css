@@ -1,0 +1,101 @@
+body {
+    background-color: black;
+    color: white;
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+nav {
+    background-color: black;
+    padding: 20px;
+    text-align: center;
+}
+
+nav ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+nav ul li {
+    display: inline-block;
+    margin: 0 15px;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: orange;
+    font-size: 18px;
+}
+
+nav ul li a:hover {
+    color: white;
+}
+
+#historia {
+    background-color: orange;
+    color: black;
+    padding: 40px 20px;
+    text-align: center;
+}
+
+#historia h1 {
+    font-size: 30px;
+    margin-bottom: 15px;
+}
+
+#historia p {
+    font-size: 18px;
+    max-width: 700px;
+    margin: 0 auto;
+    line-height: 1.6;
+    text-align: left;
+}
+
+.img-halloween {
+    width: 100%;
+    max-width: 600px;
+    border-radius: 10px;
+    display: block;
+    margin: 20px auto;
+}
+
+#info {
+    background-color: white;
+    color: black;
+    padding: 30px;
+    max-width: 800px;
+    margin: 40px auto;
+    border-radius: 10px;
+}
+
+#info h2 {
+    text-align: center;
+    font-size: 26px;
+    color: orange;
+    margin-bottom: 20px;
+}
+
+#info p {
+    font-size: 18px;
+    line-height: 1.7;
+    text-align: left;
+    margin-bottom: 20px;
+}
+
+.img-historia {
+    display: block;
+    margin: 20px auto;
+    border-radius: 10px;
+    width: 100%;
+    max-width: 600px;
+}
+
+footer {
+    background-color: black;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    margin-top: 40px;
+}
